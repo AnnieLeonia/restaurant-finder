@@ -1,0 +1,8 @@
+node_modules
+.git
+.github
+.env
+.expo
+dist
+server
+web-build
